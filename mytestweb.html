@@ -5,25 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Yuanyuan's Shop</title>
 
-   
+    
 
-<!-- <script src="https://cdn.amplitude.com/script/b866d604a10d35b2a2f45bc02716a03e.js"></script>
-<script>
-  window.amplitude.init('b866d604a10d35b2a2f45bc02716a03e', {
-    "fetchRemoteConfig":true, "autocapture":true
-  });
-</script> -->
+    <!-- <script src="https://cdn.amplitude.com/script/b866d604a10d35b2a2f45bc02716a03e.js"></script>
+    <script>
+      window.amplitude.init('b866d604a10d35b2a2f45bc02716a03e', {
+        "fetchRemoteConfig":true, "autocapture":true
+      });
+    </script> -->
 
-<script src="https://cdn.amplitude.com/libs/analytics-browser-2.11.7-min.js.gz"></script>
-<script src="https://cdn.amplitude.com/libs/plugin-session-replay-browser-1.4.0-min.js.gz"></script>
-<script>
-            const sessionReplayTracking = window.sessionReplay.plugin({
-                forceSessionTracking: true, // Enable capture of Session Start and Session End events
-                sampleRate: 1, // 100% sample rate, should reduce for production traffic.
-            });
-            window.amplitude.add(sessionReplayTracking);
-            window.amplitude.init("fd53ff8043a436a091a8dcb4aea4ddbd")
-</script>
+    <script src="https://cdn.amplitude.com/libs/analytics-browser-2.11.7-min.js.gz"></script>
+    <script src="https://cdn.amplitude.com/libs/plugin-session-replay-browser-1.4.0-min.js.gz"></script>
+    <script>
+                const sessionReplayTracking = window.sessionReplay.plugin({
+                    enableRemoteConfig: true,
+                    sampleRate: 1,
+                });
+                window.amplitude.add(sessionReplayTracking);
+                window.amplitude.init("fd53ff8043a436a091a8dcb4aea4ddbd", { fetchRemoteConfig: true });
+    </script>
 
 
     <style>
